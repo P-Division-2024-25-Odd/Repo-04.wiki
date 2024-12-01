@@ -11,6 +11,14 @@ xmlns="http://www.w3.org/TR/REC-html40">
 href="file:///C:/Users/Shrushti%20Biradar/AppData/Local/Packages/oice_16_974fa576_32c1d314_383a/AC/Temp/msohtmlclip1/01/clip.htm">
 <link rel=File-List
 href="file:///C:/Users/Shrushti%20Biradar/AppData/Local/Packages/oice_16_974fa576_32c1d314_383a/AC/Temp/msohtmlclip1/01/clip_filelist.xml">
+<!--[if !mso]>
+<style>
+v\:* {behavior:url(#default#VML);}
+o\:* {behavior:url(#default#VML);}
+x\:* {behavior:url(#default#VML);}
+.shape {behavior:url(#default#VML);}
+</style>
+<![endif]-->
 <style>
 <!--table
 	{mso-displayed-decimal-separator:"\.";
@@ -27,9 +35,7 @@ col
 br
 	{mso-data-placement:same-cell;}
 td
-	{padding-top:1px;
-	padding-right:1px;
-	padding-left:1px;
+	{padding:0px;
 	mso-ignore:padding;
 	color:black;
 	font-size:10.0pt;
@@ -50,10 +56,28 @@ td
 	mso-rotate:0;}
 .xl65
 	{color:black;
+	font-weight:700;
 	font-family:Arial, sans-serif;
 	mso-font-charset:0;
-	text-align:center;}
+	text-align:center;
+	border-top:.5pt solid black;
+	border-right:none;
+	border-bottom:.5pt solid black;
+	border-left:.5pt solid black;
+	background:white;
+	mso-pattern:white none;}
 .xl66
+	{color:black;
+	font-family:Arial, sans-serif;
+	mso-font-charset:0;
+	text-align:center;
+	border-top:.5pt solid black;
+	border-right:.5pt solid black;
+	border-bottom:.5pt solid black;
+	border-left:none;
+	background:white;
+	mso-pattern:white none;}
+.xl67
 	{color:black;
 	font-family:Arial, sans-serif;
 	mso-font-charset:0;
@@ -61,21 +85,21 @@ td
 	border:.5pt solid black;
 	background:#F4CCCC;
 	mso-pattern:#F4CCCC none;}
-.xl67
+.xl68
 	{color:black;
 	font-family:Arial, sans-serif;
 	mso-font-charset:0;
 	border:.5pt solid black;
 	background:#FFF2CC;
 	mso-pattern:#FFF2CC none;}
-.xl68
+.xl69
 	{font-family:Arial, sans-serif;
 	mso-font-charset:0;
 	text-align:left;
 	border:none;
 	background:#FFF2CC;
 	mso-pattern:#FFF2CC none;}
-.xl69
+.xl70
 	{font-size:16.0pt;
 	font-weight:700;
 	font-family:Arial, sans-serif;
@@ -84,12 +108,12 @@ td
 	border:none;
 	background:yellow;
 	mso-pattern:yellow none;}
-.xl70
+.xl71
 	{color:windowtext;
 	font-family:Arial, sans-serif;
 	mso-font-charset:0;
 	border:none;}
-.xl71
+.xl72
 	{color:windowtext;
 	font-family:Arial, sans-serif;
 	mso-font-charset:0;
@@ -97,7 +121,7 @@ td
 	border-right:none;
 	border-bottom:.5pt solid black;
 	border-left:none;}
-.xl72
+.xl73
 	{color:windowtext;
 	font-family:Arial, sans-serif;
 	mso-font-charset:0;
@@ -112,29 +136,29 @@ td
 <body link="#1155CC" vlink="#1155CC">
 
 
-TEAM Number - 4 |  
--- | --
- 
-1 | Rangoli drawing | Automatic   start(Button or switch) |  
-2 |   | Software commond   (mobile & ESP32 ) |  
-3 |   | Alert   notification(visual or Audible signal) |  
-4 |   | Grip in handling the   machine |  
-5 |   | Gesture   control(Motion detection) |  
-6 |   | Mobile app   notification (push notifications) |  
-7 |   | Link or connection   (device pairing or linking) |  
-8 |   | Handheld mobile control |  
-9 |   | Human machine   interaction |  
-  |   | Control the motion |  
-11 |   |   |  
-12 |   |   |  
-13 |   |   |  
-14 |   |   |  
-15 |   |   |  
-16 |   |   |  
-17 |   |   |  
-18 |   |   |  
-19 |   |   |  
-  |   |   |  
+  |   |  
+-- | -- | --
+TEAM Number - 4
+
+1 | Rangoli drawing | Automatic   start(Button or switch)
+2 |   | Software commond   (mobile & ESP32 )
+3 |   | Alert   notification(visual or Audible signal)
+4 |   | Grip in handling the   machine
+5 |   | Gesture   control(Motion detection)
+6 |   | Mobile app   notification (push notifications)
+7 |   | Link or connection   (device pairing or linking)
+8 |   | Handheld mobile control
+9 |   | Human machine   interaction
+  |   | Control the motion
+11 |   |  
+12 |   |  
+13 |   |  
+14 |   |  
+15 |   |  
+16 |   |  
+17 |   |  
+18 |   |  
+19 |   |  
 
 
 
@@ -143,7 +167,6 @@ TEAM Number - 4 |  
 </html>
 
 
-![image](https://github.com/user-attachments/assets/8284f2c7-1c76-4c80-8e6f-161bf541f80f)
 
 
 
@@ -154,15 +177,7 @@ TEAM Number - 4 |  
 
 
 
-
-
-
-
-
-
-
-
-
+![image](https://github.com/user-attachments/assets/1fdde088-d417-4983-a519-9e8c087bb2f9)
 
 
 
@@ -382,12 +397,4 @@ Serial   No. | Subfunctions | Concept   1 | Concept   2 | Concept   3 | Concept 
 
 
 
-
-
-
-
-
-
-
-
-![image](https://github.com/user-attachments/assets/99e11827-0083-4013-975f-93d0b1a82734)
+![image](https://github.com/user-attachments/assets/f4cca503-525b-4e1d-bf15-d2f5329dff3a)
