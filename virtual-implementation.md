@@ -1,3 +1,32 @@
+6.1 2D Sketches of all parts
+
+![image](https://github.com/user-attachments/assets/492d5625-5fef-4717-a247-69d070ca91fc)
+
+![image](https://github.com/user-attachments/assets/a88ed59b-7f1a-4d98-9f97-144762e0b4cd)
+
+![image](https://github.com/user-attachments/assets/6246e671-f3ce-47e6-be0d-997abd4da5ba)
+
+![image](https://github.com/user-attachments/assets/b03c3ee8-3662-4cb3-8fb9-281a24c222f5)
+
+![image](https://github.com/user-attachments/assets/ae74ef18-a560-4e9d-afb9-a08c861cd6f7)
+
+![image](https://github.com/user-attachments/assets/f08a061e-8940-4288-a2d0-f6c217434cdd)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ![image](https://github.com/user-attachments/assets/87123ecd-8f7f-4fc3-a868-f18fcf38e776)
 ![image](https://github.com/user-attachments/assets/f651441a-89d2-48bc-a7e4-9d258ed3b174)
 [C] FLOWCHART
