@@ -9,4 +9,6 @@ Sprint 3
 
 Bill of materials
 
+![image](https://github.com/user-attachments/assets/4afe8be8-9f6b-4238-9250-77f1152c97ed)
+
 
